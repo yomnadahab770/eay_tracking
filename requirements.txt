@@ -1,0 +1,30 @@
+# AURA v3.1 PRO - Production Dependencies
+# ==========================================
+
+# Core dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+mediapipe>=0.10.0
+customtkinter>=5.2.0
+paho-mqtt>=1.6.0
+torch>=2.0.0
+torchvision>=0.15.0
+pillow>=10.0.0
+
+# Performance & Optimization
+onnxruntime>=1.15.0          # ONNX inference acceleration
+psutil>=5.9.0                # RAM monitoring & process management
+
+# Audio Feedback
+pygame>=2.5.0                # Audio feedback (click, beep, SOS sounds)
+
+# Production & System Management
+pyinstaller>=6.0.0           # Standalone executable builder
+
+# Optional but recommended for production:
+optuna>=3.0.0                # Hyperparameter tuning
+pydantic>=2.0.0              # Data validation
+pytest>=7.0.0                # Unit testing
+
+# Security
+pyOpenSSL>=23.0.0            # TLS certificate handling
